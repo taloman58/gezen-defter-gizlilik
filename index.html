@@ -24,7 +24,7 @@
 </head>
 <body>
 <h1>Gizlilik Politikası — Gezen Defter</h1>
-<p><strong>Son güncelleme:</strong> 17 Ekim 2026 <strong>Uygulama:</strong> Gezen Defter (<code>com.gezendefter.app</code>)</p>
+<p><strong>Son güncelleme:</strong> 2 Aralık 2026 <strong>Uygulama:</strong> Gezen Defter (<code>com.gezendefter.app</code>)</p>
 <hr>
 <h2>Kısaca</h2>
 <p>Gezen Defter bir <strong>veresiye defteridir</strong>. Girdiğiniz her şey <strong>sizin telefonunuzda</strong> durur. Defteriniz için sunucumuz yok, hesabınız yok, <strong>defteriniz bize gönderilmez</strong>. Uygulama internete yalnız üç küçük iş için çıkar: bizden <strong>duyuru</strong> almak, uygulama <strong>hata verdiğinde</strong> hatanın teknik kaydını bize iletmek (Google Firebase, bkz. 4.1) ve siz <strong>"Görüş bildirin"</strong> ile bize yazdığınızda mesajınızı ulaştırıp cevabımızı size getirmek (bkz. 4.2). Bu üçünde defterinizden hiçbir bilgi yoktur. Defteriniz telefonun dışına iki durumda çıkar: siz kendi elinizle paylaştığınızda, ya da telefonunuzun Google yedeklemesi açıksa Android onu sizin Google hesabınıza yedeklediğinde (bkz. 5. Yedekler).</p>
@@ -104,6 +104,15 @@
 <li>Bu bilgileri yalnızca size cevap vermek ve uygulamayı düzeltmek için kullanırız, kimseyle paylaşmayız. Kötüye kullanımı önlemek için gönderen bağlantının IP adresinin yalnız tek yönlü özeti tutulur.</li>
 <li>Mesajlarınızın silinmesini isterseniz <a href="mailto:talhatarhan@gmail.com">talhatarhan@gmail.com</a> adresine yazmanız yeterlidir.</li>
 </ul>
+<h3>4.3 "Tam sürüm": uygulama içi satın alma</h3>
+<p>Uygulama belli sayıda hesaba kadar ücretsizdir; daha fazlası için bir kez ödenen "Tam sürüm" vardır. Satın alma <strong>tamamen Google Play üzerinden</strong> yapılır.</p>
+<ul>
+<li><strong>Kart ve ödeme bilgileriniz bize gelmez.</strong> Ödemeyi Google alır ve <a href="https://policies.google.com/privacy">Google'ın gizlilik politikasına</a> göre işler.</li>
+<li>Uygulama, Google Play'e yalnız "bu Google hesabında tam sürüm var mı?" diye sorar ve cevabı telefonunuzda saklar. Bu bilgiyi kendi sunucumuza göndermeyiz.</li>
+<li><strong>Defterinizden hiçbir bilgi</strong> satın alma sırasında gönderilmez.</li>
+<li>Satın almasanız da hesaplarınız, kayıtlarınız ve yedekleriniz çalışmaya devam eder.</li>
+<li>Google bize satışın muhasebe bilgilerini (sipariş numarası, tutar, ülke gibi) Play Console'da gösterir. Bunları yalnız yasal kayıt ve iade işlemleri için kullanırız.</li>
+</ul>
 <hr>
 <h2>5. Yedekler</h2>
 <ul>
@@ -126,6 +135,7 @@
 <tr><td><code>USE_BIOMETRIC</code>, <code>USE_FINGERPRINT</code></td><td>Açılış kilidini parmak iziyle açmak — yalnız siz açarsanız kullanılır</td></tr>
 <tr><td><code>VIBRATE</code></td><td>Bildirim geldiğinde telefonun titremesi</td></tr>
 <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Duyuru almak, hata kaydını iletmek ve "Görüş bildirin" mesajınızı göndermek (bkz. 4.1, 4.2). Defteriniz bu bağlantıdan gönderilmez.</td></tr>
+<tr><td><code>com.android.vending.BILLING</code></td><td>Tam sürümü Google Play üzerinden satın alabilmek (bkz. 4.3)</td></tr>
 <tr><td><code>com.google.android.c2dm.permission.RECEIVE</code>, <code>WAKE_LOCK</code></td><td>Duyurunun, uygulama kapalıyken de telefona ulaşabilmesi (Firebase'in kendi izinleri)</td></tr>
 <tr><td><code>READ_CONTACTS</code></td><td><strong>"Rehberden seç"</strong> — yalnız siz o düğmeye bastığınızda istenir; seçtiğiniz tek kişinin adı ve telefonu forma yazılır (bkz. 3.1). İzin vermezseniz form elle doldurulmaya devam eder. Yazma izni (<code>WRITE_CONTACTS</code>) <strong>istenmez.</strong></td></tr>
 </tbody></table>
